@@ -9,3 +9,4 @@ Communication Skills
 ## Goals
 Inaan barto programming
 inaan barto softwer developer
+inaan helo shaqo iT
